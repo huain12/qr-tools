@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulk QR Code Generator – Batch QR Codes to ZIP | QR Tools Hub</title>
+<meta name="description" content="Free bulk QR code generator. Paste lines or upload CSV, generate up to 200 codes, download all as a ZIP of PNGs. No sign-up.">
+<meta name="keywords" content="bulk qr code generator, batch qr codes, multiple qr codes, qr code csv generator">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://huain12.github.io/qr-tools/tools/bulk-qr-code.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Tools Hub">
+<meta property="og:title" content="Bulk QR Code Generator – Batch QR Codes to ZIP | QR Tools Hub">
+<meta property="og:description" content="Free bulk QR code generator. Paste lines or upload CSV, generate up to 200 codes, download all as a ZIP of PNGs. No sign-up.">
+<meta property="og:url" content="https://huain12.github.io/qr-tools/tools/bulk-qr-code.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bulk QR Code Generator – Batch QR Codes to ZIP | QR Tools Hub">
+<meta name="twitter:description" content="Free bulk QR code generator. Paste lines or upload CSV, generate up to 200 codes, download all as a ZIP of PNGs. No sign-up.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Bulk QR Code Generator", "url": "https://huain12.github.io/qr-tools/tools/bulk-qr-code.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free bulk QR code generator. Paste lines or upload CSV, generate up to 200 codes, download all as a ZIP of PNGs. No sign-up."}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/qr-tools/"}, {"@type": "ListItem", "position": 2, "name": "Bulk QR Code Generator", "item": "https://huain12.github.io/qr-tools/tools/bulk-qr-code.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What CSV format should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Two columns: name,content \u2014 for example \u201cTable 1,https://example.com/menu\u201d. A header row is detected and skipped. Single-column lists also work."}}, {"@type": "Question", "name": "How many codes can I make at once?", "acceptedAnswer": {"@type": "Answer", "text": "Up to 200 per batch. For more, run several batches; each takes only seconds."}}, {"@type": "Question", "name": "Are the codes static?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, each PNG encodes its content directly with no tracking or expiry."}}]}]</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-in">
+<a class="logo" href="../index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="url(#lg)"/><g fill="#fff"><rect x="8" y="8" width="13" height="13" rx="2.5"/><rect x="27" y="8" width="13" height="13" rx="2.5"/><rect x="8" y="27" width="13" height="13" rx="2.5"/></g><g fill="#1e1b4b"><rect x="11.5" y="11.5" width="6" height="6" rx="1.2"/><rect x="30.5" y="11.5" width="6" height="6" rx="1.2"/><rect x="11.5" y="30.5" width="6" height="6" rx="1.2"/></g><g fill="#fff"><rect x="27" y="27" width="6" height="6" rx="1.2"/><rect x="35" y="35" width="5" height="5" rx="1.2"/><rect x="27" y="37" width="4" height="4" rx="1"/><rect x="37" y="27" width="3.5" height="3.5" rx="1"/></g></svg><span>QR <em>Tools Hub</em></span></a>
+<button id="nav-toggle" class="icon-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav id="main-nav" aria-label="Main">
+<a href="../index.html">All Tools</a>
+<a href="../tools/wifi-qr-code.html">Wi-Fi QR</a>
+<a href="../tools/bulk-qr-code.html">Bulk QR</a>
+<a href="../about.html">About</a>
+</nav>
+<button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">◐</button>
+</div></header>
+
+<main class="wrap">
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+<a href="../index.html">Home</a> › <span aria-current="page">Bulk QR Code Generator</span></nav>
+<div class="tool-head"><h1>Bulk QR Code Generator</h1><p>Paste a list or upload a CSV — get a ZIP of named PNG QR codes in seconds.</p></div>
+<div class="ad-slot" data-ad-slot="1" aria-label="Advertisement"></div><div class="ad-slot" data-ad-slot="2" aria-label="Advertisement"></div>
+
+<div class="editor">
+<div>
+<div class="panel">
+<h2>Your list</h2>
+<div class="field"><label for="bulk-input">One entry per line, or CSV <span class="hint">name,content — up to 200 codes</span></label>
+<textarea id="bulk-input" style="min-height:180px" placeholder="Homepage,https://example.com&#10;Menu,https://example.com/menu&#10;https://example.com/contact"></textarea></div>
+<div class="field"><label for="bulk-file">Or upload a CSV / TXT file</label>
+<input type="file" id="bulk-file" accept=".csv,.txt,text/csv,text/plain"></div>
+<p id="bulk-count" aria-live="polite"></p>
+<div class="btn-row" style="justify-content:flex-start">
+<button type="button" class="btn btn-primary" id="btn-bulk-zip" disabled>Generate &amp; download ZIP</button>
+<button type="button" class="btn btn-ghost" id="btn-bulk-sample">Load sample</button>
+<button type="button" class="btn btn-ghost" id="btn-clear">Clear</button>
+</div>
+<p class="msg" id="qr-error" hidden></p>
+<p class="msg" id="qr-status" hidden></p>
+<ul class="warnings" id="qr-warnings" hidden></ul>
+<ul id="bulk-list" aria-label="Preview of generated codes"></ul>
+</div>
+<div class="ad-slot" data-ad-slot="5" aria-label="Advertisement"></div>
+</div>
+<div>
+<div class="panel" id="design-controls">
+<h2>Design</h2>
+
+<div class="design-grid">
+<div class="field"><label for="opt-fg">QR color</label>
+<input type="color" id="opt-fg" value="#111827"></div>
+<div class="field"><label for="opt-bg">Background</label>
+<input type="color" id="opt-bg" value="#ffffff"></div>
+<div class="field"><label for="opt-style">Module style</label>
+<select id="opt-style"><option value="square">Square (safest)</option>
+<option value="dot">Dots</option><option value="rounded">Rounded</option></select></div>
+<div class="field"><label for="opt-ec">Error correction</label>
+<select id="opt-ec"><option value="L">L — low (most data)</option><option value="M" selected>M — medium</option><option value="Q">Q — quartile</option><option value="H">H — high (logo-safe)</option></select></div>
+<div class="field"><label for="opt-size">Download size</label>
+<select id="opt-size"><option value="256">256 × 256 px</option><option value="512" selected>512 × 512 px</option><option value="1024">1024 × 1024 px</option><option value="2048">2048 × 2048 px</option></select></div>
+<div class="field"><label for="opt-margin">Margin (quiet zone)</label>
+<input type="number" id="opt-margin" min="0" max="16" value="4"></div>
+</div>
+<div class="field" id="opt-size-custom-wrap" hidden>
+<label for="opt-size-custom">Custom size in pixels (64–4096)</label>
+<input type="number" id="opt-size-custom" min="64" max="4096" value="512"></div>
+
+</div></div>
+</div>
+<div class="ad-slot" data-ad-slot="3" aria-label="Advertisement"></div><div class="ad-slot" data-ad-slot="4" aria-label="Advertisement"></div>
+<section class="content">
+<h2>About this tool</h2>
+<p>The <strong>bulk QR code generator</strong> creates many codes at once for product labels, asset tags, table numbers, event badges and inventory. Paste one URL or text per line, or upload a CSV with <strong>name,content</strong> columns to control each file name.</p><p>Everything is generated locally in your browser and packed into a single ZIP of PNG files — no account, no per-code fee and no upload of your list to a server. Batches of up to 200 codes keep phones and laptops responsive.</p>
+<h2>How to create your bulk qr QR code</h2>
+<ol><li>Paste lines or upload a CSV file (name,content).</li><li>Choose size, colors and error correction for the whole batch.</li><li>Click generate and download the ZIP.</li><li>Check a few codes with your phone before printing labels.</li></ol>
+<h3>Example</h3><p>A warehouse labels 120 shelves: the CSV lists each shelf name and its inventory URL, and the ZIP arrives with files like <strong>Aisle-4-Shelf-2.png</strong> ready to print.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><details><summary>What CSV format should I use?</summary><p>Two columns: name,content — for example “Table 1,https://example.com/menu”. A header row is detected and skipped. Single-column lists also work.</p></details><details><summary>How many codes can I make at once?</summary><p>Up to 200 per batch. For more, run several batches; each takes only seconds.</p></details><details><summary>Are the codes static?</summary><p>Yes, each PNG encodes its content directly with no tracking or expiry.</p></details></div>
+</section>
+<div class="ad-slot" data-ad-slot="6" aria-label="Advertisement"></div><div class="ad-slot" data-ad-slot="7" aria-label="Advertisement"></div>
+<section class="related">
+<h2>Related QR tools</h2>
+<div class="tool-grid"><a class="tool-card" data-slug="url-qr-code" data-search="website url qr code turn any website link into a scannable qr code for print, packaging and posters. url to qr code, website qr code generator, link to qr code, qr code for website, free qr maker" href="../tools/url-qr-code.html">
+<span class="tile" style="background:#2563eb"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>
+<span class="badge">Popular</span><h3>Website URL QR Code</h3><p>Turn any website link into a scannable QR code for print, packaging and posters.</p></a><a class="tool-card" data-slug="text-qr-code" data-search="text to qr code encode plain text, notes or instructions that appear on screen when scanned. text to qr code, plain text qr generator, qr code message, note qr code" href="../tools/text-qr-code.html">
+<span class="tile" style="background:#7c3aed"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7V5h14v2"/><path d="M12 5v14"/><path d="M9 19h6"/></svg></span>
+<h3>Text to QR Code</h3><p>Encode plain text, notes or instructions that appear on screen when scanned.</p></a><a class="tool-card" data-slug="wifi-qr-code" data-search="wi-fi qr code guests join your wi-fi by scanning — no typing long passwords. wifi qr code generator, share wifi qr, qr code wifi password, guest wifi qr code" href="../tools/wifi-qr-code.html">
+<span class="tile" style="background:#0d9488"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9a15 15 0 0 1 19 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M8.6 16a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.4" r="1" fill="currentColor"/></svg></span>
+<span class="badge">Popular</span><h3>Wi-Fi QR Code</h3><p>Guests join your Wi-Fi by scanning — no typing long passwords.</p></a><a class="tool-card" data-slug="email-qr-code" data-search="email qr code scanning opens a pre-addressed email with subject and message ready to send. email qr code generator, mailto qr code, qr code email address, contact email qr" href="../tools/email-qr-code.html">
+<span class="tile" style="background:#db2777"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+<h3>Email QR Code</h3><p>Scanning opens a pre-addressed email with subject and message ready to send.</p></a></div>
+</section>
+<div class="ad-slot" data-ad-slot="8" aria-label="Advertisement"></div><div class="ad-slot" data-ad-slot="9" aria-label="Advertisement"></div><div class="ad-slot" data-ad-slot="10" aria-label="Advertisement"></div>
+</main>
+<script>window.QR_TOOL={"type": "bulk", "slug": "bulk-qr-code", "filename": "bulk-qr-codes", "defaultEc": "M", "basePath": "../"};</script>
+<script src="../assets/vendor/qrcode.js"></script>
+<script src="../assets/js/qr-core.js"></script>
+<script src="../assets/js/zip.js"></script>
+<script src="../assets/js/qr-editor.js"></script>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-grid">
+<div><h3>QR Tools Hub</h3>
+<p class="footer-note">Free QR code generators that run entirely in your browser.
+Codes are static — no tracking, no expiry, no sign-up. Your data never leaves your device.</p></div>
+<div><h3>Popular tools</h3><ul><li><a href="../tools/url-qr-code.html">Website URL QR Code</a></li>
+<li><a href="../tools/text-qr-code.html">Text to QR Code</a></li>
+<li><a href="../tools/wifi-qr-code.html">Wi-Fi QR Code</a></li>
+<li><a href="../tools/email-qr-code.html">Email QR Code</a></li>
+<li><a href="../tools/whatsapp-qr-code.html">WhatsApp QR Code</a></li>
+<li><a href="../tools/phone-qr-code.html">Phone Number QR Code</a></li></ul></div>
+<div><h3>Site</h3><ul>
+<li><a href="../index.html">All QR tools</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../contact.html">Contact</a></li>
+<li><a href="../privacy.html">Privacy Policy</a></li>
+<li><a href="../terms.html">Terms of Use</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+</ul></div></div>
+<p class="copyright">© 2026 QR Tools Hub. QR Code is a registered trademark of DENSO WAVE INCORPORATED.</p>
+</div></footer>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/ads-config.js"></script>
+</body>
+</html>

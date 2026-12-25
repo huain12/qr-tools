@@ -1,0 +1,50 @@
+name: Extract zip
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '*.zip'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract qr-tools.zip
+        run: |
+          python3 - << 'PY'
+          import zipfile, os, shutil, pathlib
+          z='qr-tools.zip'
+          out=pathlib.Path('_extract')
+          if out.exists(): shutil.rmtree(out)
+          out.mkdir()
+          with zipfile.ZipFile(z) as f: f.extractall(out)
+          src=out
+          if not (out/'index.html').exists():
+              dirs=[p for p in out.iterdir() if p.is_dir()]
+              files=[p for p in out.iterdir() if p.is_file()]
+              if len(dirs)==1 and not files:
+                  src=dirs[0]
+          for p in src.rglob('*'):
+              rel=p.relative_to(src)
+              if str(rel).startswith('.github'):
+                  continue
+              dest=pathlib.Path(rel)
+              if p.is_dir():
+                  dest.mkdir(parents=True, exist_ok=True)
+              else:
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copy2(p,dest)
+          shutil.rmtree(out)
+          os.remove(z)
+          print('extracted')
+          PY
+          ls -la
+      - name: Commit extracted files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet || git commit -m 'Extract qr-tools.zip'
+          git push
